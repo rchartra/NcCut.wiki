@@ -2,6 +2,8 @@
 
 Here you can find installation instructions, usage examples, and a break down of the output data structure. This wiki will be updated as new features are added.
 
+If you require additional support please contact rchartra@uw.edu.
+
 ## Table of contents:
 * Installation
 * Usage
