@@ -66,3 +66,7 @@
 3. When done select the download button and a popup will appear asking for a filename to save the project as. 
 4. Unlike the other tools, downloading will not clear the viewing area. You can clear it manually by selecting any of the tool buttons on the right.
 
+#### Uploading a project
+1. Load the file you worked on before and select "Multiple Marker"
+2. Select the "Upload Project" button and enter the name of you project file
+3. All markers from file will load and you can continue working on the project as you had before
