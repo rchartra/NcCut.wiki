@@ -57,7 +57,7 @@ python3 cutview.py
 * You will need to have [python](https://www.python.org/downloads/) installed on your computer
 * Ensure you have X11 on your computer (not always the case on Macs)
 
-## Windows specific:
+## Windows specific
 
 * You might need to write the full path to the python executable on your computer
   * can be found by: where.exe python
