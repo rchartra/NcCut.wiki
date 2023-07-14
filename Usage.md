@@ -57,6 +57,7 @@
 * This tool allows you to do multiple markers at a time and save them all as a single "project"
 * You can upload previous projects to edit or continue them
 
+#### Working on a project
 1. Hit "Multiple Marker" button to enter transect mode
 2. Create as many markers as you wish
     * Select "New Line" to begin a new marker
