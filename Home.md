@@ -5,7 +5,6 @@ Here you can find installation instructions, usage examples, and a break down of
 If you require additional support please contact rchartra@uw.edu.
 
 ## Table of contents:
-* Installation
-* Usage
-* Data format
-* Notes
+1.) Installation
+2.) Usage
+3.) Data format
